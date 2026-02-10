@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+const choice = prompt("Do you want to find Force, Mass, or Acceleration?").toLowerCase().trim();
+/* 
+This asks the user what they want to find
+It also uses the .trim() to make sure theres no case sensitivity
+*/
+
+if (choice == "force"){
+    const M = Number (prompt("What's Your Mass *In Kilograms* "));
+    const A = Number (prompt("What's Your Acceleration *m/s^2* "));
+    document.write("The force of the object is " + M*A + " Newtons");
+    // This conditional finds the force of the object
+} else if (choice == "mass"){
+    const F = Number (prompt("What's Your Force *In Newtons* "));
+    const A = Number (prompt("What's Your Acceleration *m/s^2* "));
+    document.write("The mass of the object is " + F/A + " Kilograms");
+    // This conditional finds the mass of the object
+}else if (choice == "acceleration"){
+    const F = Number (prompt("What's Your Force *In Newtons* "));
+    const M = Number (prompt("What's Your Mass *In Kilograms* "));
+    document.write("The acceleration of the object is " + F/M + " m/s^2");
+    // This conditional finds the acceleration of the object
+}</script>
+
+</body>
+</html>
